@@ -1,6 +1,6 @@
 {
   "name": "goodlivo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search used items for sale on Goodlivo and prepare listings and wanted posts for people to check and post.",
   "mcpServers": {
     "goodlivo": {

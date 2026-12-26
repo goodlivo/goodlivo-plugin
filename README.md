@@ -8,7 +8,7 @@ Use [Goodlivo](https://goodlivo.app) from your AI assistant. Find used items for
 
 > Post that I'm looking for a standing desk, up to $150.
 
-No account or API key is needed. Your assistant prepares posts, and you check and post them in the Goodlivo app.
+No account or API key is needed. Your assistant prepares posts, and you check and post them in the Goodlivo app for iPhone, which is coming soon to the App Store.
 
 ## Install
 
@@ -49,6 +49,6 @@ gemini extensions install https://github.com/goodlivo/goodlivo-plugin
 
 ## Privacy
 
-Your assistant sends Goodlivo your search words, and a location if you give one. It can't see your Goodlivo account, chats or orders. See the [Privacy Policy](https://goodlivo.app/privacy).
+Your assistant sends Goodlivo what it needs to search or to fill in a post: your search words, a location if you give one, and the text of the draft. Anyone with a draft's link can read it. Your assistant can't see your Goodlivo account, chats or orders. See the [Privacy Policy](https://goodlivo.app/privacy).
 
 Questions? Write to hello@goodlivo.app.
